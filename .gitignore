@@ -1,0 +1,11 @@
+# Local test decks & real student/teacher photos (NEVER push personal photos to public GitHub!)
+demo_test/
+demo_cleanroom/
+*.pptx
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
